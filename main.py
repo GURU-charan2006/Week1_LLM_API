@@ -101,7 +101,14 @@ def ask_llm(prompt: str) -> str:
                 "Quota Error: Free-tier rate limit or quota reached. "
                 "Please wait a moment and try again."
             )
-        if "TIMED OUT" in error_text or "TIMEOUT" in error_text or "CONNECT" in error_text:
+        if (
+            "TIMED OUT" in error_text
+            or "TIMEOUT" in error_text
+            or "CONNECT" in error_text
+            or "GETADDRINFO" in error_text
+            or "11001" in error_text
+            or "DNS" in error_text
+        ):
             return (
                 "Network Error: Could not connect to the Gemini API (or the request timed out). "
                 "Please check your internet connection and try again."
