@@ -80,7 +80,8 @@ Chatbot closed. Goodbye!
 ```
 
 ## Screenshots
-*(Add 2–3 screenshots of your terminal output here after uploading to GitHub)*
+<img width="1917" height="930" alt="image" src="https://github.com/user-attachments/assets/da7ea72b-47b5-4b70-a2a7-169f9fe3fee0" />
+
 
 ## Author
 **Badimala Guru Charan**  
