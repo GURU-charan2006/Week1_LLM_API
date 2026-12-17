@@ -82,6 +82,8 @@ Chatbot closed. Goodbye!
 ## Screenshots
 <img width="1917" height="930" alt="image" src="https://github.com/user-attachments/assets/da7ea72b-47b5-4b70-a2a7-169f9fe3fee0" />
 
+<img width="1628" height="897" alt="image" src="https://github.com/user-attachments/assets/48724ee9-3ced-41ac-9c46-21792a4ff700" />
+
 
 ## Author
 **Badimala Guru Charan**  
